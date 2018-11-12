@@ -1,4 +1,4 @@
-# Savior - A social platform to connect people in need to blood donors!
+### Savior - A social platform to connect people in need to blood donors!
 
 Team Members:
 1. [Drashti Bhuta](https://www.linkedin.com/in/drashti-bhuta/)
