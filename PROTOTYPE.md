@@ -15,3 +15,7 @@ Once the user gets to know about all the blood banks near him/her, the user can 
 4. Address
 5. Operating Hours
 
+
+# Demo Video
+[Prototype Video](https://drive.google.com/file/d/1QkcFh9g1KE72F5Auj8bpVrWsORxlpdyW/view?usp=sharing)
+
