@@ -9,9 +9,9 @@ Depending on the entered location in the text box, the Google Place API returns 
 
 # Details Results:
 Once the user gets to know about all the blood banks near him/her, the user can find out more details about the blood bank by clicking on any of the displayed results. When the user clicks on the address of one of the blood banks, the details page gives the following details of the blood bank:
-Name of the blood bank
-Ratings so far for that bank
-Contact number
-Address
-Operating Hours
+1. Name of the blood bank
+2. Ratings so far for that bank
+3. Contact number
+4. Address
+5. Operating Hours
 
