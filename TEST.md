@@ -31,11 +31,12 @@
 * Expanded list includes further details like…..
 
 **4. Community**
-      ...
+      This feature allow you to access all the posts posted by various user.
 
-**5. The bottom panel:**
+**5. The bottom panel:** provides a quick navigation to Profile, Home Screen, Favorites and creating a Post
 **a. Favorite**
-   ……….
+The user can mark Donation centers/ blood bank near them as Favorite by clicking on the "heart" icon . All the marked favorites are available from the bottom panel.
+
 
 **b. Home**
 * This is the index page of the application. If at all you are viewing any of the other three options, this button allows you to come back to the Home page.
@@ -46,8 +47,8 @@
 * This form includes: title, description, …..
 
 **d. User Profile**
-* This feature allows you to view and edit your profile.
-* …...
+* This feature allows you to view your profile.
+* The profile distinguishes between donors and blood bank members.
 
 
 # Features NOT available to the Anonymous User (Not logged in):
